@@ -3,7 +3,7 @@ module github.com/plexusone/omnivoice
 go 1.26.6
 
 require (
-	github.com/grokify/mogo v0.75.0
+	github.com/grokify/mogo v0.76.1
 	github.com/plexusone/elevenlabs-go v0.15.1
 	github.com/plexusone/omni-deepgram v0.7.0
 	github.com/plexusone/omni-google v0.7.0
